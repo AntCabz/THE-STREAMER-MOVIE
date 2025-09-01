@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Streamer Movie — Pitch Site</title>
+  <meta name="description" content="A bold, eye‑catching pitch deck site for a streamer‑themed ensemble movie." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <style>
+:root {
+  --bg1: #0f0c29;
+  --bg2: #302b63;
+  --bg3: #24243e;
+  --card: rgba(255,255,255,0.06);
+  --card-border: rgba(255,255,255,0.12);
+  --text: #e8ecff;
+  --muted: #b6c1ff;
+  --accent: #ff4bd8;
+  --accent-2: #7c3aed;
+  --link: #ff5a7a;
+}
+* { box-sizing: border-box; }
+html, body { margin:0; padding:0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji"; background: radial-gradient(1200px 600px at 20% -10%, rgba(255,0,150,.15), transparent 50%), linear-gradient(135deg, var(--bg1), var(--bg2) 55%, var(--bg3)); color: var(--text); }
+a { color: var(--link); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.container { max-width: 980px; margin: 0 auto; padding: 24px; }
+.hero { padding: 96px 0 56px; text-align: center; position: relative; }
+.badge { display:inline-block; font-size: 12px; letter-spacing: .1em; color:#fff; background: linear-gradient(90deg,#ff1f71,#ff8a00); border-radius: 999px; padding: 6px 10px; font-weight: 800; box-shadow: 0 6px 20px rgba(255, 79, 140, .35); }
+.title { font-size: clamp(40px, 6vw, 80px); line-height: 1.02; margin: 12px 0 4px; font-weight: 900; letter-spacing: .5px; text-shadow: 0 8px 40px rgba(0,0,0,.6); }
+.subtitle { font-style: italic; opacity: .85; margin-bottom: 12px;}
+.hero-blurb { max-width: 800px; margin: 16px auto 28px; color: var(--muted); font-size: 15px; }
+.cta-row { display:flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 10px;}
+.btn { border: 1px solid var(--card-border); background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.02)); color: #fff; padding: 12px 16px; border-radius: 14px; font-weight: 700; letter-spacing: .2px; backdrop-filter: blur(6px); box-shadow: inset 0 0 0 1px rgba(255,255,255,.06), 0 10px 30px rgba(0,0,0,.25); }
+.btn:hover { transform: translateY(-1px); box-shadow: inset 0 0 0 1px rgba(255,255,255,.12), 0 16px 40px rgba(0,0,0,.3); }
+.section { margin: 32px auto; background: var(--card); border: 1px solid var(--card-border); border-radius: 16px; padding: 22px; box-shadow: 0 10px 50px rgba(0,0,0,.25); }
+.section-title { font-size: clamp(20px, 2.3vw, 28px); margin: 22px 12px 10px; letter-spacing: .4px; }
+p { margin: 10px 12px; line-height: 1.7; color: var(--text); }
+ul, ol { margin: 10px 28px; }
+.spacer { height: 8px; }
+.footer { text-align:center; opacity: .6; font-size: 12px; padding: 32px 0 60px; }
+.nav { position: sticky; top: 0; backdrop-filter: blur(6px); background: linear-gradient(180deg, rgba(0,0,0,.35), transparent); border-bottom: 1px solid rgba(255,255,255,.06); z-index: 10; }
+.nav .inner { max-width: 980px; margin: 0 auto; padding: 10px 16px; display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+.nav a { color: #e2d9ff; text-decoration: none; font-weight: 700; opacity: .9; }
+.nav a:hover { opacity: 1; text-decoration: underline; }
+.card { margin: 18px 0; }
+.term { position: relative; cursor: help; font-weight: 800; color: #fff; text-shadow: 0 0 0 transparent; border-bottom: 1px dashed rgba(255,255,255,.45); }
+.term::after {
+  content: attr(data-def);
+  position: absolute;
+  left: 0;
+  bottom: 110%;
+  transform: translateY(6px);
+  white-space: normal;
+  max-width: 320px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #fff;
+  background: radial-gradient(220px 120px at 20% -10%, rgba(255, 75, 216, .4), transparent 50%),
+              linear-gradient(180deg, rgba(32,22,64,.95), rgba(18,12,48,.95));
+  border: 1px solid rgba(255,255,255,.2);
+  opacity: 0;
+  pointer-events: none;
+  transition: all .15s ease;
+  box-shadow: 0 14px 60px rgba(0,0,0,.45);
+}
+.term:hover::after { opacity: 1; transform: translateY(0); }
+hr { border: none; height: 1px; background: linear-gradient(90deg, transparent, rgba(255,255,255,.25), transparent); margin: 22px 0; }
+.section .grouped p + p { margin-top: 12px; }
+small.note { display:block; margin: 8px 12px; color: var(--muted); }
+</style>
+</head>
+<body>
+  <div class="nav"><div class="inner"><a href="#the-pitch">THE PITCH</a> • <a href="#but-first…-what-are-‘streamers">BUT FIRST… WHAT ARE ‘STREAMERS’</a> • <a href="#the-top-3-streamers">THE TOP 3 STREAMERS</a> • <a href="#kai-cenat">KAI CENAT</a> • <a href="#other-popular-streamers">OTHER POPULAR STREAMERS</a> • <a href="#how-popular-are-streamers-in-the-outside-world">HOW POPULAR ARE STREAMERS IN THE OUTSIDE WORLD?</a> • <a href="#the-movie-idea">THE MOVIE IDEA</a> • <a href="#next-steps">NEXT STEPS?</a></div></div>
+  <main class="container">
+    
+<div class="hero">
+  <span class="badge">LIVE NOW</span>
+  <h1 class="title">THE STREAMER MOVIE</h1>
+  <div class="subtitle">(pun intended)</div>
+  <div class="hero-blurb">Explosions. Car chases. Shoot‑outs. Maybe even aliens… with the world’s most famous <span class="term" data-def="Creators who broadcast live video online, in real time.">streamers</span> front and center.</div>
+  <div class="cta-row">
+    <a class="btn" href="#the-pitch">Read the Pitch</a>
+    <a class="btn" href="#the-movie-idea">The Movie Idea</a>
+    <a class="btn" href="#next-steps">Next Steps</a>
+  </div>
+</div>
+
+    <section class="section">
+<h1 class="title">THE STREAMER MOVIE</h1>
+<div class="subtitle">(pun intended)</div>
+<div class="spacer"></div>
+</section><section class="section">
+<h2 class="section-title" id="the-pitch">THE PITCH</h2>
+<p>A ridiculous, high-octane movie featuring popular streamers such as <span class="term" data-def="Kai Cenat: definition coming soon.">Kai Cenat</span>, <span class="term" data-def="IShowSpeed, Druski: definition coming soon.">IShowSpeed, Druski </span>and more…</p>
+<p>Think car chases, explosions, shoot-outs and maybe even aliens… all with the world’s most famous streamers.</p>
+</section><section class="section">
+<h2 class="section-title" id="but-first…-what-are-‘streamers">BUT FIRST… WHAT ARE ‘STREAMERS’</h2>
+<p>A streamer is a content creator who broadcasts live videos online, opening their personal lives to audiences in real time. Using platforms like Twitch, YouTube Live, Kick, and Facebook Gaming, streamers will entertain their audiences how they see best, whether that’s playing video games, chatting, performing music, cooking, or exploring everyday life. Mostly from the comfort of their own room.</p>
+<p>What makes streaming unique is the interaction: audiences don’t just watch, they engage directly through live chat, monetary donations, and community events. Streamers are now part of a rapidly growing digital economy. Many make a living through subscriptions, sponsorships, ad revenue, and generous fan support, turning their passion into a profession.</p>
+<p>Today, streaming is a new form of entertainment where the distance between creator and audience is closer than ever.</p>
+</section><section class="section">
+<h2 class="section-title" id="the-top-3-streamers">THE TOP 3 STREAMERS</h2>
+<p>1. <span class="term" data-def="Ibai Llanos (19.8M followers): definition coming soon.">Ibai Llanos (19.8M followers)</span></p>
+<p>A Spanish creator at the heart of the global streaming scene, Ibai is known for his special events, sports collaborations, and variety streams. He’s hosted everything from esports tournaments to celebrity boxing matches, making him a cultural icon beyond Twitch.</p>
+<p><span class="term" data-def="2. Ninja (19.2M followers): definition coming soon.">2. Ninja (19.2M followers)</span></p>
+<p>One of the first streamers to break into mainstream celebrity, Ninja rose to fame through Fortnite and competitive gaming. His high-energy streams and collaborations with global stars helped bring streaming into the spotlight.</p>
+<p><span class="term" data-def="3. Kai Cenat (18.7M followers): definition coming soon.">3. Kai Cenat (18.7M followers)</span></p>
+<p>Kai Cenat has become the face of a new wave of streamers, blending comedy, variety content, and large-scale events like his viral “<span class="term" data-def="Mafiathon.: definition coming soon.">Mafiathon.</span>” His charisma and creativity keep him at the top of Twitch culture.</p>
+</section><section class="section">
+<h2 class="section-title" id="kai-cenat">KAI CENAT</h2>
+<p>Out of the top 3 streamers, Kai Cenat is the most involved with content creation. He has almost 19M followers on Twitch (a popular live-streaming platform) and 19.5M on TikTok. For the entire month of September, he is hosting a 24/7 live stream where he is planning to gain an additional 1M followers. He calls it the Mafiathon and it’s the third and final streaming event of its kind. His previous streams shattered all kinds of streaming records. His streaming collective AMP (Any Means Possible), are also well known.</p>
+<p>Kai released a Mafiathon trailer last week which is already over 1M views. It has serious production value behind it and even features Michael B. Jordan. It shows Kai as a gangster going up against Michael’s character in a violent shoot-out. The trailer also features other high-profile streamers: <a href="https://www.youtube.com/watch?v=jxH1dKuQfj0" target="_blank" rel="noopener">Mafiathon</a><a href="https://www.youtube.com/watch?v=jxH1dKuQfj0" target="_blank" rel="noopener"> 3 - (Official Trailer</a><a href="https://www.youtube.com/watch?v=jxH1dKuQfj0" target="_blank" rel="noopener">)</a></p>
+<p>Kai has also collabed with Kevin Hart to promote a previous stream: <a href="https://www.youtube.com/watch?v=yLxoVrFpLmQ" target="_blank" rel="noopener">Thanksgiving With Kai, Kevin &amp; </a><a href="https://www.youtube.com/watch?v=yLxoVrFpLmQ" target="_blank" rel="noopener">Druski</a><a href="https://www.youtube.com/watch?v=yLxoVrFpLmQ" target="_blank" rel="noopener"> | Official Trailer</a></p>
+<p>And has even released a short film on YouTube called <a href="https://www.youtube.com/watch?v=5Fzmm7PF6BA&amp;t=158s" target="_blank" rel="noopener">Global Pursuit</a>, a rush hour inspired short where he stars alongside his other popular streamer friend, Ray. It has 22M views.</p>
+</section><section class="section">
+<h2 class="section-title" id="other-popular-streamers">OTHER POPULAR STREAMERS</h2>
+<div class="spacer"></div>
+<p><span class="term" data-def="IShowSpeed (43.5M YouTube subscribers): definition coming soon.">IShowSpeed (43.5M YouTube subscribers) </span></p>
+<div class="spacer"></div>
+<p>IShowSpeed (Darren Watkins Jr.) is one of the most explosive personalities in streaming. Speed is known for his high-energy antics, gaming streams, and unpredictable stunts. He has collaborated with celebrities like Cristiano Ronaldo, his hero. <a href="https://www.forbes.com/sites/jonyoushaei/2024/12/13/how-ishowspeed-became-a-global-phenomenon/?utm_source=chatgpt.com" target="_blank" rel="noopener">Speed is</a><a href="https://www.forbes.com/sites/jonyoushaei/2024/12/13/how-ishowspeed-became-a-global-phenomenon/?utm_source=chatgpt.com" target="_blank" rel="noopener"> </a><a href="https://www.forbes.com/sites/jonyoushaei/2024/12/13/how-ishowspeed-became-a-global-phenomenon/?utm_source=chatgpt.com" target="_blank" rel="noopener">a</a><a href="https://www.forbes.com/sites/jonyoushaei/2024/12/13/how-ishowspeed-became-a-global-phenomenon/?utm_source=chatgpt.com" target="_blank" rel="noopener"> </a><a href="https://www.forbes.com/sites/jonyoushaei/2024/12/13/how-ishowspeed-became-a-global-phenomenon/?utm_source=chatgpt.com" target="_blank" rel="noopener">global </a><a href="https://www.forbes.com/sites/jonyoushaei/2024/12/13/how-ishowspeed-became-a-global-phenomenon/?utm_source=chatgpt.com" target="_blank" rel="noopener">internet phenomenon</a>, as  reported by Forbes, especially among Gen Z audiences and younger audiences.</p>
+<div class="spacer"></div>
+<p><span class="term" data-def="KSI (16.6M YouTube subscribers): definition coming soon.">KSI (16.6M YouTube subscribers) </span></p>
+<div class="spacer"></div>
+<p>KSI (Olajide Olatunji) is a multi-hyphenate creator: YouTuber, rapper, boxer, and entrepreneur. He first rose to fame through FIFA gameplay videos but quickly expanded into music, entertainment, and business. A co-founder of the Sidemen collective and Prime Hydration, KSI has sold out arenas as a musician and headlined blockbuster boxing events against Logan Paul and others. His career represents the evolution of internet fame into <a href="https://www.cityam.com/sidemen-ksi-led-youtube-stars-rake-in-millions-as-popularity-grows/?utm_source=chatgpt.com" target="_blank" rel="noopener">a mainstream entertainment empire</a>.</p>
+<div class="spacer"></div>
+<p><span class="term" data-def="Druski (4.2M YouTube subscribers): definition coming soon.">Druski (4.2M YouTube subscribers)</span></p>
+<div class="spacer"></div>
+<p>Druski (Drew Desbordes) is a comedian and entertainer who’s made his mark through viral sketches, collaborations with hip-hop artists, and live shows. Known for his improv humor and larger-than-life personality, Druski has built a brand that spans Instagram, YouTube, and live events. He often parodies music industry stereotypes and has become a cultural figure in rap and internet comedy. In February this year he released a satirical reality dating series on YouTube called <a href="https://www.youtube.com/watch?v=bYSc5EWNick" target="_blank" rel="noopener">Coulda</a><a href="https://www.youtube.com/watch?v=bYSc5EWNick" target="_blank" rel="noopener"> Been Love</a> where contestant compete for his affections in order to stay on the ‘Coulda Been Love Estate’.</p>
+<div class="spacer"></div>
+</section><section class="section">
+<h2 class="section-title" id="how-popular-are-streamers-in-the-outside-world">HOW POPULAR ARE STREAMERS IN THE OUTSIDE WORLD?</h2>
+<p>Right now IShowSpeed is hosting a 24/7 live-stream whilst he tours America, previous tours has seen <a href="https://www.youtube.com/shorts/nxDwN2fOzwQ" target="_blank" rel="noopener">mobs gather in the streets</a>.</p>
+<p>The same can be said for Kai Cenat who hosted a giveaway in New York <a href="https://www.youtube.com/shorts/_mALCCzwqNw" target="_blank" rel="noopener">that quickly became a mob</a>.</p>
+</section><section class="section">
+<h2 class="section-title" id="the-movie-idea">THE MOVIE IDEA</h2>
+<p>Without further ado… I have been wondering if there is an ensemble movie idea featuring these streamers? A ridiculous comedy movie in the vein of THIS IS THE END? I imagine they would play versions of themselves but in a hilarious high-stakes situations. They all frequently collab with each other, which their fans go crazy about, so a well-made, yet slightly camp, theatrical, or even streaming movie is bound to break the internet!</p>
+</section><section class="section">
+<h2 class="section-title" id="next-steps">NEXT STEPS?</h2>
+<p>Kai and Speed are both streaming for this month so we could probably check in with their reps and see if they are open to film ideas?</p>
+<div class="spacer"></div>
+</section>
+    <div class="footer">© Pitch site generated from your document. All hyperlinks are embedded where provided.</div>
+  </main>
+</body>
+</html>
